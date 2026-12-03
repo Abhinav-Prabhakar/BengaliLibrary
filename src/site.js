@@ -80,8 +80,7 @@ function leaf(b, i) {
       <div class="en">${ROMAN[i]} খণ্ড · ${b.short} · CEFR ${b.level}</div>
       <p>${b.note}</p>
       <div class="meta">
-        <span><b>${bn(b.pages)}</b> pages</span>
-        <span>36 chapters · 4 tests</span>
+        <span><b>${bn(b.pages)}</b> পাতা · <b>${bn(36)}</b> অধ্যায় · <b>${bn(4)}</b> টেস্ট</span>
         ${built ? `<span class="go">পড়ুন →</span>` : `<span>প্রস্তুত হচ্ছে</span>`}
       </div>
     </div>
@@ -109,7 +108,7 @@ guides.forEach((b, i) => {
     <h3>${b.bn}</h3>
     <div class="en">${b.short} · ${b.level}</div>
     <div class="say">${SAY[b.id] || ""}</div>
-    <div class="pg">${bn(b.pages)} pages${built ? " · PDF" : ""}</div>`;
+    <div class="pg">${bn(b.pages)} পাতা${built ? " · PDF" : ""}</div>`;
   $("#guides-shelf").appendChild(el);
 });
 
