@@ -417,12 +417,16 @@ const BOOKS  = [
     "cat": "Course",
     "level": "B1",
     "note": "The language that argues: clauses, the correlative, reported speech, the editorial, the CV, the meeting, the negotiation.",
-    "meta": "36 chapters · 4 sitting tests · 80-item final",
-    "pages": 105,
-    "words": "",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · 632 answers · 2,482 words",
+    "pages": 114,
+    "words": "2,482",
     "ac": "#7f5533",
     "cv": "#eadcc6",
-    "soon": true
+    "soon": false,
+    "pdf": "books/bengali-volume-3-b1.pdf",
+    "cover": "covers/v3.jpg",
+    "strip": "shots/v3.png",
+    "mb": "3.7"
   },
   {
     "id": "v4",
@@ -665,7 +669,7 @@ const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
 $("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
-$("#s-words").textContent = bn(1646);
+$("#s-words").textContent = bn(2482);
 $("#chip").textContent = `${bn(6)} খণ্ড`;
 
 </script>
