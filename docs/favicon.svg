@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bengali Library">
+  <rect width="64" height="64" rx="4" fill="#f7f1e3"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="2" fill="none" stroke="#d8cbb2"/>
+  <text x="32" y="48" font-family="Noto Serif Bengali, Bangla MN, serif" font-size="38"
+        font-weight="600" text-anchor="middle" fill="#a63d24">ব</text>
+</svg>

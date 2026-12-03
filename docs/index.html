@@ -5,35 +5,68 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bengali Library — six volumes, A1 to C2</title>
 <meta name="description" content="A complete course in Kolkata Bengali: six volumes from A1 to C2, five picture guides for the city, romanised on every line. Free A4 PDFs.">
+<link rel="canonical" href="https://abhinav-prabhakar.github.io/BengaliLibrary/">
+<meta name="author" content="Abhinav Prabhakar">
+<meta name="theme-color" content="#b08968">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bengali Library">
+<meta property="og:url" content="https://abhinav-prabhakar.github.io/BengaliLibrary/">
 <meta property="og:title" content="Bengali Library — six volumes, A1 to C2">
 <meta property="og:description" content="Kolkata Bengali, from the alphabet to literature. Free A4 PDFs, every word romanised and glossed.">
-<meta name="theme-color" content="#b08968">
+<meta property="og:image" content="https://abhinav-prabhakar.github.io/BengaliLibrary/shots/pages.png">
+<meta property="og:image:alt" content="Three pages from Volume One: a chapter opening with its ornamental initial, the word list, and the grammar under it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bengali Library — six volumes, A1 to C2">
+<meta name="twitter:description" content="Kolkata Bengali, from the alphabet to literature. Free A4 PDFs.">
+<meta name="twitter:image" content="https://abhinav-prabhakar.github.io/BengaliLibrary/shots/pages.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="mask-icon" href="favicon.svg" color="#a63d24">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage",
+ "name":"Bengali Library","url":"https://abhinav-prabhakar.github.io/BengaliLibrary/",
+ "description":"A complete course in Kolkata Bengali: six volumes A1 to C2 and five picture guides for the city.",
+ "inLanguage":"en","about":{"@type":"Language","name":"Bengali","alternateName":"বাংলা"},
+ "publisher":{"@type":"Person","name":"Abhinav Prabhakar","url":"https://github.com/Abhinav-Prabhakar"}}
+</script>
 <style>
-/* BengaliLibrary — a puthi, not a shelf.
-   Sand paper, a Bengali serif, double rules, and one ornamental letterform.
+/* BengaliLibrary — a puthi you can leaf through.
+   Sand paper, a Bengali serif, a ruled frame, and one huge tinted letterform.
    The level is an earth ramp: clay at A1, near-black at C2. */
 
 :root{
-  --ink:#1d1913; --mute:#6d6353; --rule:#d8cbb2; --paper:#f7f1e3; --tint:#efe6d2;
+  --ink:#1d1913; --ink2:#3b3328; --mute:#6d6353; --rule:#d8cbb2; --rule2:#e3d8c2;
+  --paper:#f7f1e3; --tint:#efe6d2;
   --a1:#b08968; --a2:#9a6f4a; --b1:#7f5533; --b2:#6a3f2a; --c1:#4f2f24; --c2:#2a1c16;
   --clay:#a63d24; --indigo:#243a63;
   --serif:"Charter","Iowan Old Style",Georgia,serif;
   --bengali:"Noto Serif Bengali","Bangla MN","Bangla Sangam MN",serif;
-  --max:1000px;
+  --max:1080px;
 }
 *{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
 body{
   margin:0; background:var(--paper); color:var(--ink);
   font:16px/1.66 var(--serif);
-  background-image:radial-gradient(rgba(109,99,83,.055) 1px, transparent 1px);
+  background-image:radial-gradient(rgba(109,99,83,.06) 1px, transparent 1px);
   background-size:3px 3px;
+  padding:0;
 }
 a{ color:inherit; text-decoration:none; }
-.wrap{ max-width:var(--max); margin:0 auto; padding:0 32px; }
+.wrap{ max-width:var(--max); margin:0 auto; padding:0 40px; }
 .bn{ font-family:var(--bengali); font-weight:500; }
+::selection{ background:var(--a1); color:#fff; }
+
+/* ---------- the ruled frame ---------- */
+.frame{ position:fixed; inset:12px; pointer-events:none; z-index:20; border:1px solid var(--rule); }
+.frame::before{ content:""; position:absolute; inset:4px; border:1px solid var(--rule2); }
+.frame i{ position:absolute; width:7px; height:7px; background:var(--a1); transform:rotate(45deg); }
+.frame i:nth-child(1){ left:-4px; top:-4px; }
+.frame i:nth-child(2){ right:-4px; top:-4px; }
+.frame i:nth-child(3){ left:-4px; bottom:-4px; }
+.frame i:nth-child(4){ right:-4px; bottom:-4px; }
 
 /* ---------- ornamental rules ---------- */
 .rule{ display:flex; align-items:center; gap:14px; margin:0; color:var(--mute); }
@@ -42,152 +75,278 @@ a{ color:inherit; text-decoration:none; }
 .rule span{ font-family:var(--bengali); font-size:15px; color:var(--a1); letter-spacing:1px; }
 
 /* ---------- masthead ---------- */
-header.mast{ padding:26px 0 0; }
-.mast .row{ display:flex; align-items:flex-end; gap:20px; padding-bottom:16px; }
+header.mast{ padding:30px 0 0; }
+.mast .row{ display:flex; align-items:flex-end; gap:20px; padding-bottom:14px; }
 .brand{ display:flex; align-items:baseline; gap:12px; }
-.brand b{ font-family:var(--bengali); font-weight:600; font-size:26px; letter-spacing:-.3px; }
+.brand b{ font-family:var(--bengali); font-weight:600; font-size:27px; letter-spacing:-.3px; }
 .brand i{ font-style:italic; font-size:14px; color:var(--mute); }
-nav.top{ margin-left:auto; display:flex; gap:20px; font-size:11.5px; letter-spacing:1.6px;
+nav.top{ margin-left:auto; display:flex; gap:22px; font-size:11.5px; letter-spacing:1.5px;
   text-transform:uppercase; color:var(--mute); }
-nav.top a:hover{ color:var(--ink); }
+nav.top a{ border-bottom:1px solid transparent; padding-bottom:2px; }
+nav.top a:hover{ color:var(--ink); border-color:var(--rule); }
+.chip{ font-size:13px; border:1px solid var(--rule); padding:5px 9px 7px; color:var(--mute); }
 
 /* ---------- hero ---------- */
-.hero{ padding:64px 0 26px; position:relative; }
-.hero .glyph{
-  position:absolute; right:-30px; top:-10px; font-family:var(--bengali); font-weight:500;
-  font-size:300px; line-height:1; color:var(--a1); opacity:.09; pointer-events:none;
-  user-select:none;
+.hero{ display:grid; grid-template-columns:1.1fr .9fr; gap:52px; align-items:start;
+  padding:66px 0 30px; position:relative; }
+.hero::after{
+  content:"ব"; position:absolute; right:-20px; top:-34px; font-family:var(--bengali);
+  font-size:300px; line-height:1; color:var(--a1); opacity:.06; pointer-events:none; z-index:0;
 }
-.hero .kicker{ font-size:11.5px; letter-spacing:2.4px; text-transform:uppercase; color:var(--mute); }
-.hero h1{ font-family:var(--bengali); font-weight:600; font-size:clamp(38px,6vw,64px);
-  line-height:1.06; margin:14px 0 0; letter-spacing:-.4px; max-width:20ch; }
+.hero-copy{ position:relative; z-index:1; }
+.kicker{ font-size:11px; letter-spacing:2.4px; text-transform:uppercase; color:var(--mute); }
+.hero h1{ font-family:var(--bengali); font-weight:600; font-size:clamp(44px,6.4vw,78px);
+  line-height:1.08; margin:16px 0 0; letter-spacing:-.5px; }
 .hero h1 em{ font-style:normal; color:var(--b1); }
-.hero .lede{ font-size:17.5px; line-height:1.62; color:#3b3328; max-width:56ch; margin:20px 0 0; }
-.hero .lede b{ font-weight:600; }
+.hero h1 em .danda{ margin-left:-.14em; }
+.lede{ font-size:17px; line-height:1.62; color:var(--ink2); max-width:50ch; margin:22px 0 0; }
+.lede b{ font-weight:600; }
+.ctas{ display:flex; align-items:center; gap:24px; margin:26px 0 0; flex-wrap:wrap; }
+.btn{ display:inline-flex; align-items:center; gap:9px; background:var(--ink); color:var(--paper);
+  font:600 11.5px/1 var(--serif); letter-spacing:1.4px; text-transform:uppercase; padding:14px 18px;
+  transition:background .2s, transform .2s; }
+.btn:hover{ background:var(--b1); transform:translateY(-1px); }
+.lnk{ font-size:14px; border-bottom:1.5px solid var(--a1); padding-bottom:2px; }
+.lnk:hover{ color:var(--b1); }
 
-.stats{ display:flex; flex-wrap:wrap; gap:0 44px; margin:34px 0 0; padding:18px 0 0;
+.stats{ display:flex; flex-wrap:wrap; gap:0 40px; margin:34px 0 0; padding:18px 0 0;
   border-top:1px solid var(--rule); }
-.stat b{ display:block; font-family:var(--bengali); font-weight:600; font-size:25px; }
-.stat span{ font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:var(--mute); }
+.stat b{ display:block; font-family:var(--bengali); font-weight:600; font-size:26px; }
+.stat span{ font-size:10.5px; letter-spacing:1.3px; text-transform:uppercase; color:var(--mute); }
+
+/* ---------- the vowel card ---------- */
+.letters{ position:relative; z-index:2; background:#fbf7ec; border:1px solid var(--rule);
+  box-shadow:0 0 0 5px var(--paper), 0 0 0 6px var(--rule2), 0 16px 34px rgba(74,60,40,.10);
+  padding:18px 18px 16px; }
+.lhead{ display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+  border-bottom:1px solid var(--rule); padding-bottom:10px; }
+.lhead span{ font-family:var(--bengali); font-size:15px; color:var(--b1); }
+.lhead small{ font-size:10.5px; letter-spacing:1.2px; text-transform:uppercase; color:var(--mute); }
+.letters .grid{ display:grid; grid-template-columns:repeat(6,1fr); gap:4px; margin:12px 0; }
+.letters button{
+  appearance:none; border:1px solid var(--rule2); background:var(--paper); cursor:pointer;
+  font-family:var(--bengali); font-size:19px; color:var(--ink); padding:9px 0 10px; line-height:1;
+  transition:background .16s, color .16s, border-color .16s, transform .16s;
+}
+.letters button:hover{ border-color:var(--a1); transform:translateY(-1px); }
+.letters button.on{ background:var(--b1); border-color:var(--b1); color:#fbf7ec; }
+.detail{ display:grid; grid-template-columns:64px 1fr; gap:14px; align-items:center;
+  border-top:1px solid var(--rule); padding-top:12px; min-height:86px; }
+.detail .big{ font-family:var(--bengali); font-size:46px; line-height:1; color:var(--b1); }
+.detail .ro{ font-style:italic; font-size:13px; color:var(--mute); }
+.detail .w{ font-family:var(--bengali); font-size:19px; margin-top:2px; }
+.detail .wl{ font-weight:600; }
+.detail .g{ font-size:13px; color:var(--ink2); margin-top:2px; }
+
+/* ---------- word strip ---------- */
+.wordstrip{ border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  background:var(--tint); margin:8px 0 0; }
+.wrow{ display:flex; align-items:center; gap:30px; padding:20px 0; flex-wrap:wrap; }
+.wlabel{ font-family:var(--bengali); font-size:13px; color:var(--b1); letter-spacing:.4px; }
+.wlabel span{ display:block; font-family:var(--serif); font-size:10px; letter-spacing:1.4px;
+  text-transform:uppercase; color:var(--mute); margin-top:3px; }
+.wmain{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
+.wmain b{ font-family:var(--bengali); font-weight:600; font-size:30px; }
+.wmain i{ font-style:italic; font-size:15px; color:var(--mute); }
+.wmain span{ font-size:15px; color:var(--ink2); }
+.wbtn{ margin-left:auto; appearance:none; background:none; border:1px solid var(--b1); color:var(--b1);
+  font-family:var(--bengali); font-size:14px; padding:8px 14px 10px; cursor:pointer; transition:background .2s, color .2s; }
+.wbtn:hover{ background:var(--b1); color:var(--paper); }
 
 /* ---------- sections ---------- */
-section{ padding:54px 0; }
-.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:8px; }
-.sec-head h2{ font-family:var(--bengali); font-weight:600; font-size:24px; margin:0; }
+section{ padding:64px 0 8px; }
+.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:6px; }
+.sec-head h2{ font-family:var(--bengali); font-weight:600; font-size:26px; margin:0; }
 .sec-head p{ margin:0; font-style:italic; font-size:14.5px; color:var(--mute); }
 
-/* ---------- folio cards ---------- */
-.shelf{ display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:26px; }
-.folio{
-  position:relative; background:#fbf7ec; border:1px solid var(--rule);
-  box-shadow:0 0 0 4px var(--paper), 0 0 0 5px var(--rule), 0 14px 30px rgba(74,60,40,.10);
-  padding:26px 26px 22px; display:flex; gap:22px; align-items:flex-start;
-  transition:transform .18s ease, box-shadow .18s ease;
-}
-.folio:hover{ transform:translateY(-3px); box-shadow:0 0 0 4px var(--paper), 0 0 0 5px var(--rule), 0 20px 40px rgba(74,60,40,.16); }
-.folio .watermark{
-  position:absolute; right:10px; bottom:-18px; font-family:var(--bengali); font-size:86px;
-  line-height:1; color:var(--c); opacity:.10; pointer-events:none; user-select:none;
-}
-.folio .cover{ flex:none; width:92px; }
-.folio .cover img{ width:92px; height:auto; box-shadow:0 2px 4px rgba(60,45,25,.18); }
-.folio .ghost{ width:92px; aspect-ratio:210/297; background:var(--tint);
-  border:1px solid var(--rule); display:flex; flex-direction:column; align-items:center;
-  justify-content:center; gap:3px; font-family:var(--bengali); color:var(--mute); font-size:11px; }
-.folio .body{ position:relative; z-index:1; }
-.folio .kicker{ font-size:10.5px; letter-spacing:1.8px; text-transform:uppercase; color:var(--mute); }
-.folio h3{ font-family:var(--bengali); font-weight:600; font-size:21px; margin:5px 0 2px; }
-.folio .en{ font-style:italic; font-size:13.5px; color:var(--mute); margin:0 0 8px; }
-.folio p{ margin:0; font-size:14.5px; line-height:1.55; color:#3b3328; }
-.folio .meta{ margin-top:10px; font-size:11.5px; letter-spacing:.3px; color:var(--mute);
-  display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
-.folio .meta b{ font-family:var(--bengali); font-weight:600; color:var(--ink); }
-.folio .go{ font-size:12px; letter-spacing:.6px; border-bottom:1.5px solid var(--c); padding-bottom:1px; }
-.folio.soon{ opacity:.72; }
-.folio.soon .cover .ghost{ opacity:.8; }
+/* ---------- the leaves ---------- */
+.leaves{ margin-top:22px; }
+.leaf{ display:grid; grid-template-columns:86px 1fr 118px; gap:24px; align-items:center;
+  padding:22px 0; border-top:1px solid var(--rule); position:relative; transition:background .25s; }
+.leaf:last-child{ border-bottom:1px solid var(--rule); }
+.leaf:hover{ background:#fbf6ea; }
+.medal{ width:64px; height:64px; border:1px solid var(--rule); border-radius:50%;
+  display:flex; align-items:center; justify-content:center; font-family:var(--bengali);
+  font-size:24px; color:var(--c); background:var(--paper);
+  box-shadow:inset 0 0 0 4px var(--paper), inset 0 0 0 5px var(--rule2); }
+.leaf .body h3{ font-family:var(--bengali); font-weight:600; font-size:24px; margin:0; letter-spacing:-.2px; }
+.leaf .en{ font-style:italic; font-size:13px; color:var(--mute); margin:2px 0 6px; }
+.leaf p{ margin:0; font-size:14.5px; line-height:1.55; color:var(--ink2); max-width:58ch; }
+.leaf .meta{ margin-top:8px; font-size:11.5px; color:var(--mute); display:flex; gap:14px; align-items:center; }
+.leaf .meta b{ font-family:var(--bengali); font-weight:600; color:var(--ink); }
+.leaf .go{ font-size:12px; border-bottom:1.5px solid var(--c); padding-bottom:1px; }
+.leaf .cover{ justify-self:end; }
+.leaf .cover img{ width:96px; display:block; box-shadow:0 2px 4px rgba(60,45,25,.18); }
+.leaf .ghost{ width:96px; aspect-ratio:210/297; background:var(--tint); border:1px solid var(--rule);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+  font-family:var(--bengali); color:var(--mute); font-size:11px; }
+.leaf.soon .body h3{ color:#7a6c58; }
+.leaf.soon .medal{ color:#b9a98e; }
+
+/* ---------- folios ---------- */
+.folios{ display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin-top:22px;
+  border-top:1px solid var(--rule); }
+.folio{ border-bottom:1px solid var(--rule); border-right:1px solid var(--rule); padding:20px 18px 22px;
+  min-height:210px; display:flex; flex-direction:column; transition:background .25s; }
+.folio:last-child{ border-right:0; }
+.folio:hover{ background:#fbf6ea; }
+.folio .n{ font-family:var(--bengali); font-size:28px; color:var(--c); }
+.folio h3{ font-family:var(--bengali); font-weight:600; font-size:19px; margin:12px 0 2px; }
+.folio .en{ font-style:italic; font-size:12.5px; color:var(--mute); }
+.folio .say{ margin-top:auto; padding-top:16px; font-family:var(--bengali); font-size:15px; color:var(--ink2); }
+.folio .pg{ margin-top:8px; font-size:10.5px; letter-spacing:1px; text-transform:uppercase; color:var(--mute); }
 
 /* ---------- how ---------- */
-.how{ background:var(--tint); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
-.how .grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:26px 44px; margin-top:24px; }
-.how h3{ font-family:var(--bengali); font-weight:600; font-size:16px; margin:0 0 4px; }
-.how p{ margin:0; font-size:14.5px; color:#3b3328; }
+.how{ background:var(--tint); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  margin-top:50px; padding-bottom:50px; }
+.how .rules{ display:grid; grid-template-columns:1fr 1fr; gap:0; margin-top:18px; }
+.how article{ padding:22px 30px 24px 0; }
+.how article:nth-child(2n){ padding-left:30px; border-left:1px solid var(--rule); }
+.how b{ font-family:var(--bengali); font-size:15px; color:var(--a1); }
+.how h3{ font-family:var(--bengali); font-weight:600; font-size:18px; margin:6px 0 4px; }
+.how p{ margin:0; font-size:14.5px; color:var(--ink2); max-width:52ch; }
 
 /* ---------- footer ---------- */
-footer{ padding:40px 0 60px; }
-footer .row{ display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between;
-  font-size:12.5px; color:var(--mute); }
-footer a{ border-bottom:1px solid var(--rule); }
+footer{ padding:36px 0 46px; }
+.foot{ display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; font-size:12.5px; color:var(--mute); }
+.fl{ display:flex; gap:20px; }
+.fl a{ border-bottom:1px solid var(--rule); padding-bottom:1px; }
+.fl a:hover{ color:var(--ink); border-color:var(--ink); }
 
-@media (max-width:760px){
-  .shelf{ grid-template-columns:1fr; }
-  .how .grid{ grid-template-columns:1fr; }
-  nav.top{ display:none; }
-  .hero .glyph{ font-size:190px; right:-40px; opacity:.07; }
-  .folio{ padding:20px; gap:16px; }
-  .folio .cover, .folio .cover img, .folio .ghost{ width:74px; }
+@media (max-width:900px){
+  .hero{ grid-template-columns:1fr; gap:34px; padding-top:48px; }
+  .hero::after{ font-size:220px; right:-30px; top:-40px; }
+  .leaf{ grid-template-columns:64px 1fr 92px; gap:16px; }
+  .leaf .cover img,.leaf .ghost{ width:78px; }
+  .folios{ grid-template-columns:repeat(2,1fr); }
+  .folio:nth-child(2n){ border-right:0; }
 }
+@media (max-width:640px){
+  .frame{ inset:6px; }
+  .wrap{ padding:0 22px; }
+  nav.top{ display:none; }
+  .hero h1{ font-size:clamp(38px,12vw,56px); }
+  .letters .grid{ grid-template-columns:repeat(6,1fr); }
+  .leaf{ grid-template-columns:52px 1fr; }
+  .leaf .cover{ display:none; }
+  .medal{ width:48px; height:48px; font-size:18px; }
+  .how .rules{ grid-template-columns:1fr; }
+  .how article:nth-child(2n){ padding-left:0; border-left:0; }
+  .wbtn{ margin-left:0; }
+  .folios{ grid-template-columns:1fr 1fr; }
+  .stats{ display:grid; grid-template-columns:1fr 1fr; gap:16px 20px; }
+  .sec-head{ flex-wrap:wrap; gap:4px 12px; }
+}
+
+/* ---------- the plate ---------- */
+.plate{ margin:56px 0 0; padding:0; }
+.plate img{ width:100%; height:340px; object-fit:cover; display:block; }
+.plate figcaption{ display:flex; gap:12px; align-items:baseline; margin-top:9px;
+  font-style:italic; font-size:13.5px; color:var(--mute); }
+.plate figcaption b{ font-family:var(--bengali); font-style:normal; color:var(--a1); font-size:13px; }
+@media (max-width:640px){ .plate img{ height:210px; } }
 
 </style>
 </head>
 <body>
 
+<div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
 <header class="mast">
-  <div class="wrap">
-    <div class="row">
-      <a class="brand" href="#top"><b>বাংলা</b><i>/ Library</i></a>
-      <nav class="top">
-        <a href="#course">The course</a>
-        <a href="#guides">Guides</a>
-        <a href="#how">How it works</a>
-        <a href="https://github.com/Abhinav-Prabhakar/BengaliLibrary">GitHub</a>
-      </nav>
-    </div>
-    <div class="rule"><span>❖</span></div>
+  <div class="wrap row">
+    <a class="brand" href="#top"><b class="bn">বাংলা</b><i>/ Library</i></a>
+    <nav class="top">
+      <a href="#course">The course</a>
+      <a href="#letters">The letters</a>
+      <a href="#guides">Guides</a>
+      <a href="https://github.com/Abhinav-Prabhakar/BengaliLibrary">GitHub</a>
+    </nav>
+    <span class="chip bn" id="chip">৬ খণ্ড</span>
   </div>
+  <div class="wrap"><div class="rule"><span>❖</span></div></div>
 </header>
 
 <main id="top">
 
   <div class="wrap hero">
-    <div class="glyph"><span class="bn">ব</span></div>
-    <div class="kicker">Kolkata Bengali · the script and the city</div>
-    <h1>One shelf for every <em>শব্দ</em>.</h1>
-    <p class="lede">Six volumes, A1 to C2, and five picture guides for Kolkata. <b>Romanised on every
-      line</b>, so a beginner can read a sentence before knowing the script — and glossed, so no word
-      is ever looked up in another book.</p>
-
-    <div class="stats">
-      <div class="stat"><b id="s-books">১</b><span>books out</span></div>
-      <div class="stat"><b id="s-pages">৯০</b><span>pages</span></div>
-      <div class="stat"><b id="s-words">৯৮৯</b><span>words glossed</span></div>
-      <div class="stat"><b>৬</b><span>levels, A1–C2</span></div>
+    <div class="hero-copy">
+      <div class="kicker">Kolkata Bengali · the script and the city</div>
+      <h1 class="bn">শব্দ থেকে<br><em>সাহিত্য<span class="danda">।</span></em></h1>
+      <p class="lede">Six volumes, A1 to C2, and five picture guides for Kolkata. <b>Romanised on every
+        line</b>, so a beginner can read a sentence before knowing the script — and glossed, so no word
+        is ever looked up in another book.</p>
+      <div class="stats">
+        <div class="stat"><b class="bn" id="s-books">১</b><span>books out</span></div>
+        <div class="stat"><b class="bn" id="s-pages">৯০</b><span>pages</span></div>
+        <div class="stat"><b class="bn" id="s-words">৯৮৭</b><span>words glossed</span></div>
+        <div class="stat"><b class="bn">৬</b><span>levels · A1–C2</span></div>
+      </div>
+      <div class="ctas">
+        <a class="btn" href="#course">See the shelf ↓</a>
+        <a class="lnk" href="#letters">Read the vowels →</a>
+      </div>
     </div>
+
+    <aside class="letters" id="letters">
+      <div class="lhead">
+        <span>স্বরবর্ণ</span>
+        <small>the eleven vowels · tap one</small>
+      </div>
+      <div class="grid" id="vowels"></div>
+      <div class="detail" id="vdetail"></div>
+    </aside>
   </div>
 
   <div class="wrap"><div class="rule"><span>৺</span></div></div>
 
-  <section id="course">
-    <div class="wrap">
-      <div class="sec-head"><h2>পাঠক্রম</h2><p>The course · thirty-six chapters a volume, four sitting tests, one final.</p></div>
-      <div class="shelf" id="shelf"></div>
+  <section id="word" class="wordstrip">
+    <div class="wrap wrow">
+      <div class="wlabel">আজকের শব্দ<span>a word from the glossary</span></div>
+      <div class="wmain">
+        <b class="bn" id="wword">শব্দ</b>
+        <i id="wroman">shabda</i>
+        <span id="wgloss">word</span>
+      </div>
+      <button class="wbtn" id="wnext" aria-label="Another word">আরেকটি ↻</button>
     </div>
   </section>
 
+  <section id="course">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="bn">পাঠক্রম</h2>
+        <p>The course · thirty-six chapters a volume, four sitting tests, one final.</p>
+      </div>
+      <div class="leaves" id="shelf"></div>
+    </div>
+  </section>
+
+  <div class="wrap"><figure class="plate" id="plate" hidden>
+    <img id="plateImg" alt="">
+    <figcaption><b class="bn">চিত্র</b> Kolkata, on the page and in the street.</figcaption>
+  </figure></div>
+
   <section id="guides">
     <div class="wrap">
-      <div class="sec-head"><h2>শহরের পথে</h2><p>Five picture guides · things pictured, phrases for the counter.</p></div>
-      <div class="shelf" id="guides-shelf"></div>
+      <div class="sec-head">
+        <h2 class="bn">শহরের পথে</h2>
+        <p>Five picture guides · things pictured, phrases for the counter.</p>
+      </div>
+      <div class="folios" id="guides-shelf"></div>
     </div>
   </section>
 
   <section id="how" class="how">
     <div class="wrap">
-      <div class="sec-head"><h2>কীভাবে পড়বেন</h2><p>Four rules the whole series obeys.</p></div>
-      <div class="grid">
-        <div><h3>শব্দ আগে, বাক্য পরে</h3><p>Word first, sentence after. Every chapter opens with its word list; nothing in a sentence has not been taught or glossed.</p></div>
-        <div><h3>প্রতি অধ্যায়ে দুই পাতা</h3><p>Two pages a chapter: the words, two or three explanations, a conversation or a story, one trap, twelve drills.</p></div>
-        <div><h3>উত্তর পত্রে</h3><p>Every drill and every test item is answered at the back, numbered chapter.item. Mark first, then check.</p></div>
-        <div><h3>বিনামূল্যে</h3><p>A4, no bleed, no crop marks. Print it at home, hand it to a class, keep it. Not for sale.</p></div>
+      <div class="sec-head">
+        <h2 class="bn">কীভাবে পড়বেন</h2>
+        <p>Four rules the whole series obeys.</p>
+      </div>
+      <div class="rules">
+        <article><b class="bn">০১</b><h3>শব্দ আগে, বাক্য পরে</h3><p>Word first, sentence after. Every chapter opens with its word list; nothing in a sentence has not been taught or glossed.</p></article>
+        <article><b class="bn">০২</b><h3>প্রতি অধ্যায়ে দুই পাতা</h3><p>Two pages a chapter: the words, two or three explanations, a conversation or a story, one trap, twelve drills.</p></article>
+        <article><b class="bn">০৩</b><h3>উত্তর পত্রে</h3><p>Every drill and every test item is answered at the back, numbered chapter.item. Mark first, then check.</p></article>
+        <article><b class="bn">০৪</b><h3>বিনামূল্যে</h3><p>A4, no bleed, no crop marks. Print it at home, hand it to a class, keep it. Not for sale.</p></article>
       </div>
     </div>
   </section>
@@ -197,16 +356,21 @@ footer a{ border-bottom:1px solid var(--rule); }
 <footer>
   <div class="wrap">
     <div class="rule" style="margin-bottom:22px"><span>৺</span></div>
-    <div class="row">
-      <div>Kolkata Bengali · chalit, not sadhu · set in Noto Serif Bengali and Charter · 2026</div>
-      <div>Free to read, print and teach from — not for sale. <a href="LICENSE.md">Licence</a></div>
+    <div class="row foot">
+      <div>Kolkata Bengali · chalit, not sadhu · set in Noto Serif Bengali and Charter · <span class="bn">২০২৬</span></div>
+      <div class="fl">
+        <a href="https://github.com/Abhinav-Prabhakar/BengaliLibrary">Repository</a>
+        <a href="LICENSE.md">Licence</a>
+        <a href="books/bengali-volume-1-a1.pdf">প্রথম খণ্ড · PDF</a>
+      </div>
     </div>
   </div>
 </footer>
 
 <script>
-/* The shelf is data. One array, two grids: the course and the guides. */
-const BOOKS = [
+/* The shelf is data. The vowels are a small lesson the page gives for free. */
+
+const BOOKS  = [
   {
     "id": "v1",
     "short": "Bengali I",
@@ -223,6 +387,7 @@ const BOOKS = [
     "soon": false,
     "pdf": "books/bengali-volume-1-a1.pdf",
     "cover": "covers/v1.jpg",
+    "strip": "shots/v1.png",
     "mb": "2.7"
   },
   {
@@ -376,51 +541,125 @@ const BOOKS = [
     "soon": true
   }
 ];
+const ART    = {};
+const VOWELS = [{"l": "অ", "r": "a", "w": "অনেক", "rw": "anek", "g": "much, many"}, {"l": "আ", "r": "ā", "w": "আজ", "rw": "āj", "g": "today"}, {"l": "ই", "r": "i", "w": "ইলিশ", "rw": "iliś", "g": "hilsa, the fish of the river"}, {"l": "ঈ", "r": "ī", "w": "ঈদ", "rw": "īd", "g": "Eid"}, {"l": "উ", "r": "u", "w": "উপর", "rw": "upar", "g": "on, above"}, {"l": "ঊ", "r": "ū", "w": "ঊষা", "rw": "ūṣā", "g": "dawn"}, {"l": "ঋ", "r": "ṛ", "w": "ঋতু", "rw": "ṛtu", "g": "season"}, {"l": "এ", "r": "e", "w": "এক", "rw": "ek", "g": "one"}, {"l": "ঐ", "r": "oi", "w": "ঐতিহ্য", "rw": "oitihya", "g": "tradition"}, {"l": "ও", "r": "o", "w": "ওটা", "rw": "oṭā", "g": "that, that one"}, {"l": "ঔ", "r": "ou", "w": "ঔষধ", "rw": "ouṣadh", "g": "medicine"}];
+const DRAW   = [{"w": "চারজন", "r": "cārajan", "g": "four people"}, {"w": "করছ", "r": "karach", "g": "you are doing"}, {"w": "ডান", "r": "ḍān", "g": "right"}, {"w": "বলেছ", "r": "balech", "g": "you have said"}, {"w": "আমি", "r": "āmi", "g": "I"}, {"w": "আস্তে", "r": "āste", "g": "slowly, gently"}, {"w": "লোক", "r": "lok", "g": "person, man"}, {"w": "পঁচিশ", "r": "paṁciś", "g": "twenty-five"}, {"w": "এইটা", "r": "eiṭā", "g": "this one (colloquial)"}, {"w": "জানালার", "r": "jānālār", "g": "of the window"}, {"w": "পারলাম", "r": "pāralām", "g": "I could"}, {"w": "আসছে", "r": "āsache", "g": "he is coming"}, {"w": "স্প", "r": "sp", "g": "স + প conjunct"}, {"w": "ধূমপান", "r": "dhūmapān", "g": "smoking"}, {"w": "কূ", "r": "kū", "g": "the sign ূ on ক"}, {"w": "আপনার", "r": "āpanār", "g": "your (āpni)"}, {"w": "উনি", "r": "uni", "g": "he, she (respectful, near)"}, {"w": "ত্রিশ", "r": "triś", "g": "thirty"}, {"w": "তিনি", "r": "tini", "g": "he, she (respectful)"}, {"w": "আসে", "r": "āse", "g": "he comes"}, {"w": "খাওয়া", "r": "khāoyā", "g": "to eat"}, {"w": "ঊষ্ম", "r": "ūṣm", "g": "the sibilants শ ষ স হ"}, {"w": "পড়ো", "r": "paṛo", "g": "you read"}, {"w": "তেইশ", "r": "teiś", "g": "twenty-three"}, {"w": "আসতে", "r": "āsate", "g": "to come"}, {"w": "শত", "r": "śat", "g": "hundred"}, {"w": "পাঁচটা", "r": "pāṁcaṭā", "g": "five o'clock"}, {"w": "এল", "r": "el", "g": "he came"}, {"w": "কোথা", "r": "kothā", "g": "where (poetic, in compounds)"}, {"w": "বইয়ের", "r": "baiyer", "g": "of the book"}, {"w": "বইটা", "r": "baiṭā", "g": "the book"}, {"w": "আসবে", "r": "āsabe", "g": "he will come"}, {"w": "পারতে", "r": "pārate", "g": "to be able"}, {"w": "পারা", "r": "pārā", "g": "to be able"}, {"w": "ডানে", "r": "ḍāne", "g": "to the right"}, {"w": "আর", "r": "ār", "g": "and"}, {"w": "কৈ", "r": "koi", "g": "the sign ৈ on ক"}, {"w": "আমার", "r": "āmār", "g": "my"}, {"w": "পরিচয়পত্র", "r": "paricayapatr", "g": "identity document"}, {"w": "সঙ্গে", "r": "saṅge", "g": "with"}, {"w": "ওটার", "r": "oṭār", "g": "of that one"}, {"w": "গিয়েছি", "r": "giyechi", "g": "I have gone"}, {"w": "তুই", "r": "tui", "g": "you (tui, intimate)"}, {"w": "কথা", "r": "kathā", "g": "talk, words"}, {"w": "পড়ছি", "r": "paṛachi", "g": "I am reading"}, {"w": "এগারো", "r": "egāro", "g": "eleven"}, {"w": "পাঠাব", "r": "pāṭhāb", "g": "I will send"}, {"w": "ঘণ্টা", "r": "ghaṇṭā", "g": "hour"}, {"w": "পরীক্ষা", "r": "parīkṣā", "g": "examination"}, {"w": "লিপি", "r": "lipi", "g": "script"}, {"w": "বাধ্য", "r": "bādhya", "g": "obliged"}, {"w": "কর্মী", "r": "karmī", "g": "employee, clerk"}, {"w": "একটুও", "r": "ekaṭuo", "g": "(not) at all"}, {"w": "পারল", "r": "pāral", "g": "he could"}, {"w": "বন্ধুকে", "r": "bandhuke", "g": "to the friend"}, {"w": "কষ্ট", "r": "kaṣṭ", "g": "hardship, pain"}, {"w": "জ্ঞানই", "r": "jñānai", "g": "knowledge itself"}, {"w": "এক", "r": "ek", "g": "one"}, {"w": "পড়ি", "r": "paṛi", "g": "I read"}, {"w": "বোনের", "r": "boner", "g": "of the sister"}];
+
 const BN = "০১২৩৪৫৬৭৮৯";
 const bn = n => String(n).replace(/\d/g, d => BN[+d]);
-
-const $ = (s, r = document) => r.querySelector(s);
-
-function folio(b) {
-  const built = !b.soon;
-  const el = document.createElement(built ? "a" : "div");
-  el.className = "folio" + (built ? "" : " soon");
-  el.dataset.level = b.level || "";
-  if (built) el.href = b.pdf;
-  el.style.setProperty("--c", b.ac);
-
-  const cover = built
-    ? `<img src="${b.cover}" alt="${b.short} cover" loading="lazy">`
-    : `<span class="ghost">${bn(b.pages)}<br>পাতা</span>`;
-
-  el.innerHTML = `
-    <span class="cover">${cover}</span>
-    <span class="body">
-      <span class="kicker">${b.cat} · ${b.level}</span>
-      <h3>${b.bn}</h3>
-      <p class="en">${b.short}</p>
-      <p>${b.note}</p>
-      <span class="meta"><b>${bn(b.pages)}</b> pages
-        ${built ? `<span class="go">পড়ুন →</span>` : `<span>প্রস্তুত হচ্ছে</span>`}</span>
-    </span>
-    <span class="watermark">${b.glyph}</span>`;
-  return el;
-}
-
-function fill(target, list) {
-  const box = $(target);
-  list.forEach(b => box.appendChild(folio(b)));
-}
+const $  = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 const course = BOOKS.filter(b => b.cat === "Course");
 const guides = BOOKS.filter(b => b.cat === "Picture guide");
-fill("#shelf", course);
-fill("#guides-shelf", guides);
 
+/* ---------------- the vowels ---------------- */
+let vpick = 0;
+function drawVowels() {
+  const grid = $("#vowels");
+  grid.innerHTML = "";
+  VOWELS.forEach((v, i) => {
+    const b = document.createElement("button");
+    b.className = i === vpick ? "on" : "";
+    b.textContent = v.l;
+    b.setAttribute("aria-label", `${v.l} — ${v.r}`);
+    b.addEventListener("click", () => { vpick = i; drawVowels(); });
+    grid.appendChild(b);
+  });
+  const v = VOWELS[vpick];
+  $("#vdetail").innerHTML = `
+    <div class="big">${v.l}</div>
+    <div>
+      <div class="ro">${v.r}</div>
+      <div class="w"><span class="wl">${v.w}</span> <span class="ro">${v.rw}</span></div>
+      <div class="g">${v.g}</div>
+    </div>`;
+}
+if (VOWELS.length) drawVowels();
+
+/* ---------------- the word strip ---------------- */
+let wlast = -1;
+function drawWord() {
+  if (!DRAW.length) return;
+  let i = Math.floor(Math.random() * DRAW.length);
+  if (DRAW.length > 1 && i === wlast) i = (i + 1) % DRAW.length;
+  wlast = i;
+  const w = DRAW[i];
+  $("#wword").textContent = w.w;
+  $("#wroman").textContent = w.r;
+  $("#wgloss").textContent = w.g;
+}
+$("#wnext").addEventListener("click", drawWord);
+drawWord();
+
+/* ---------------- the plate ---------------- */
+if (ART.hero) {
+  const fig = $("#plate");
+  $("#plateImg").src = ART.hero;
+  $("#plateImg").alt = ART.alt || "";
+  if (ART.caption) fig.querySelector("figcaption").innerHTML = ART.caption;
+  fig.hidden = false;
+}
+
+/* ---------------- the leaves ---------------- */
+const ROMAN = ["প্রথম", "দ্বিতীয়", "তৃতীয়", "চতুর্থ", "পঞ্চম", "ষষ্ঠ"];
+
+function leaf(b, i) {
+  const built = !b.soon;
+  const el = document.createElement(built ? "a" : "div");
+  el.className = "leaf" + (built ? "" : " soon");
+  el.style.setProperty("--c", b.ac);
+  if (built) el.href = b.pdf;
+  const cover = built
+    ? `<img src="${b.cover}" alt="${b.short} cover" loading="lazy">`
+    : `<span class="ghost">${bn(b.pages)}<br>পাতা</span>`;
+  el.innerHTML = `
+    <div class="medal">${bn(i + 1)}</div>
+    <div class="body">
+      <h3>${b.bn}</h3>
+      <div class="en">${ROMAN[i]} খণ্ড · ${b.short} · CEFR ${b.level}</div>
+      <p>${b.note}</p>
+      <div class="meta">
+        <span><b>${bn(b.pages)}</b> pages</span>
+        <span>36 chapters · 4 tests</span>
+        ${built ? `<span class="go">পড়ুন →</span>` : `<span>প্রস্তুত হচ্ছে</span>`}
+      </div>
+    </div>
+    <div class="cover">${cover}</div>`;
+  return el;
+}
+course.forEach((b, i) => $("#shelf").appendChild(leaf(b, i)));
+
+/* ---------------- the guides ---------------- */
+const SAY = {
+  g1: "এক কাপ চা।",
+  g2: "এক কেজি আলু।",
+  g3: "মেট্রো কোথায়?",
+  g4: "ঝাল কম।",
+  g5: "সাহায্য দরকার।",
+};
+guides.forEach((b, i) => {
+  const built = !b.soon;
+  const el = document.createElement(built ? "a" : "div");
+  el.className = "folio";
+  el.style.setProperty("--c", b.ac);
+  if (built) el.href = b.pdf;
+  el.innerHTML = `
+    <div class="n">${bn(i + 1)}</div>
+    <h3>${b.bn}</h3>
+    <div class="en">${b.short} · ${b.level}</div>
+    <div class="say">${SAY[b.id] || ""}</div>
+    <div class="pg">${bn(b.pages)} pages${built ? " · PDF" : ""}</div>`;
+  $("#guides-shelf").appendChild(el);
+});
+
+/* ---------------- stats ---------------- */
 const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
+$("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
 $("#s-words").textContent = bn(987);
+$("#chip").textContent = `${bn(6)} খণ্ড`;
 
 </script>
 </body>
