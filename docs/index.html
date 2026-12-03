@@ -215,9 +215,9 @@ const BOOKS = [
     "cat": "Course",
     "level": "A1",
     "note": "The script, the sentence, a day in the city, the past and the plan. Thirty-six chapters, four sitting tests, an eighty-item final, the key, and a glossary of every word it prints.",
-    "meta": "36 chapters · 4 sitting tests · 80-item final · glossary of 989 words",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · glossary of 987 words",
     "pages": 90,
-    "words": "989",
+    "words": "987",
     "ac": "#b08968",
     "cv": "#efe6d2",
     "soon": false,
@@ -420,7 +420,7 @@ fill("#guides-shelf", guides);
 const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
-$("#s-words").textContent = bn(989);
+$("#s-words").textContent = bn(987);
 
 </script>
 </body>
