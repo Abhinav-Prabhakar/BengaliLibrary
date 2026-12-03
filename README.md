@@ -8,8 +8,8 @@
 
 [![Volumes](https://img.shields.io/badge/volumes-6-b08968?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-7f5533?style=flat-square)](#the-course)
-[![Pages](https://img.shields.io/badge/pages%20out-90-4f2f24?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-987-2a1c16?style=flat-square)](#all-the-pdfs)
+[![Pages](https://img.shields.io/badge/pages%20out-105-4f2f24?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-1,026-2a1c16?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-a63d24?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/BengaliLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
@@ -26,7 +26,7 @@
 
 <table>
 <tr>
-<td align="center" width="16%"><a href="docs/books/bengali-volume-1-a1.pdf"><img src="docs/covers/v1.jpg" width="150" alt="Bengali I"><br><sub><b>Bengali I</b><br>90 pages · 2.7 MB</sub></a></td>
+<td align="center" width="16%"><a href="docs/books/bengali-volume-1-a1.pdf"><img src="docs/covers/v1.jpg" width="150" alt="Bengali I"><br><sub><b>Bengali I</b><br>90 pages · 2.8 MB</sub></a></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">A2</b>96 pp<br>in preparation</div></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">B1</b>105 pp<br>in preparation</div></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">B2</b>102 pp<br>in preparation</div></td>
@@ -48,7 +48,7 @@ and a glossary of every word it prints.</sub>
 
 <table>
 <tr>
-<td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">A1</b>15 pp<br>in preparation</div></td>
+<td align="center" width="16%"><a href="docs/books/guide-01-pratham-katha.pdf"><img src="docs/covers/g1.jpg" width="132" alt="First Words"><br><sub><b>First Words</b><br>15 pages · 1.7 MB</sub></a></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">A2</b>16 pp<br>in preparation</div></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">A2</b>16 pp<br>in preparation</div></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">B1</b>16 pp<br>in preparation</div></td>
@@ -81,7 +81,7 @@ sadhu arrives in Volume Six, to be recognised and never imitated.
 | **Bengali IV** | Course | B2 | 102 | _in preparation_ |
 | **Bengali V** | Course | C1 | 117 | _in preparation_ |
 | **Bengali VI** | Course | C2 | 120 | _in preparation_ |
-| **First Words** | Picture guide | A1 | 15 | _in preparation_ |
+| **First Words** | Picture guide | A1 | 15 | [PDF](docs/books/guide-01-pratham-katha.pdf) |
 | **The Market** | Picture guide | A2 | 16 | _in preparation_ |
 | **The Street** | Picture guide | A2 | 16 | _in preparation_ |
 | **Food** | Picture guide | B1 | 16 | _in preparation_ |
