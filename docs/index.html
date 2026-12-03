@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bengali Library — six volumes, A1 to C2</title>
+<meta name="description" content="A complete course in Kolkata Bengali: six volumes from A1 to C2, five picture guides for the city, romanised on every line. Free A4 PDFs.">
+<meta property="og:title" content="Bengali Library — six volumes, A1 to C2">
+<meta property="og:description" content="Kolkata Bengali, from the alphabet to literature. Free A4 PDFs, every word romanised and glossed.">
+<meta name="theme-color" content="#b08968">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* BengaliLibrary — a puthi, not a shelf.
+   Sand paper, a Bengali serif, double rules, and one ornamental letterform.
+   The level is an earth ramp: clay at A1, near-black at C2. */
+
+:root{
+  --ink:#1d1913; --mute:#6d6353; --rule:#d8cbb2; --paper:#f7f1e3; --tint:#efe6d2;
+  --a1:#b08968; --a2:#9a6f4a; --b1:#7f5533; --b2:#6a3f2a; --c1:#4f2f24; --c2:#2a1c16;
+  --clay:#a63d24; --indigo:#243a63;
+  --serif:"Charter","Iowan Old Style",Georgia,serif;
+  --bengali:"Noto Serif Bengali","Bangla MN","Bangla Sangam MN",serif;
+  --max:1000px;
+}
+*{ box-sizing:border-box; }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.66 var(--serif);
+  background-image:radial-gradient(rgba(109,99,83,.055) 1px, transparent 1px);
+  background-size:3px 3px;
+}
+a{ color:inherit; text-decoration:none; }
+.wrap{ max-width:var(--max); margin:0 auto; padding:0 32px; }
+.bn{ font-family:var(--bengali); font-weight:500; }
+
+/* ---------- ornamental rules ---------- */
+.rule{ display:flex; align-items:center; gap:14px; margin:0; color:var(--mute); }
+.rule::before,.rule::after{ content:""; flex:1; border-top:1px solid var(--rule);
+  box-shadow:0 3px 0 -2px var(--rule); }
+.rule span{ font-family:var(--bengali); font-size:15px; color:var(--a1); letter-spacing:1px; }
+
+/* ---------- masthead ---------- */
+header.mast{ padding:26px 0 0; }
+.mast .row{ display:flex; align-items:flex-end; gap:20px; padding-bottom:16px; }
+.brand{ display:flex; align-items:baseline; gap:12px; }
+.brand b{ font-family:var(--bengali); font-weight:600; font-size:26px; letter-spacing:-.3px; }
+.brand i{ font-style:italic; font-size:14px; color:var(--mute); }
+nav.top{ margin-left:auto; display:flex; gap:20px; font-size:11.5px; letter-spacing:1.6px;
+  text-transform:uppercase; color:var(--mute); }
+nav.top a:hover{ color:var(--ink); }
+
+/* ---------- hero ---------- */
+.hero{ padding:64px 0 26px; position:relative; }
+.hero .glyph{
+  position:absolute; right:-30px; top:-10px; font-family:var(--bengali); font-weight:500;
+  font-size:300px; line-height:1; color:var(--a1); opacity:.09; pointer-events:none;
+  user-select:none;
+}
+.hero .kicker{ font-size:11.5px; letter-spacing:2.4px; text-transform:uppercase; color:var(--mute); }
+.hero h1{ font-family:var(--bengali); font-weight:600; font-size:clamp(38px,6vw,64px);
+  line-height:1.06; margin:14px 0 0; letter-spacing:-.4px; max-width:20ch; }
+.hero h1 em{ font-style:normal; color:var(--b1); }
+.hero .lede{ font-size:17.5px; line-height:1.62; color:#3b3328; max-width:56ch; margin:20px 0 0; }
+.hero .lede b{ font-weight:600; }
+
+.stats{ display:flex; flex-wrap:wrap; gap:0 44px; margin:34px 0 0; padding:18px 0 0;
+  border-top:1px solid var(--rule); }
+.stat b{ display:block; font-family:var(--bengali); font-weight:600; font-size:25px; }
+.stat span{ font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:var(--mute); }
+
+/* ---------- sections ---------- */
+section{ padding:54px 0; }
+.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:8px; }
+.sec-head h2{ font-family:var(--bengali); font-weight:600; font-size:24px; margin:0; }
+.sec-head p{ margin:0; font-style:italic; font-size:14.5px; color:var(--mute); }
+
+/* ---------- folio cards ---------- */
+.shelf{ display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:26px; }
+.folio{
+  position:relative; background:#fbf7ec; border:1px solid var(--rule);
+  box-shadow:0 0 0 4px var(--paper), 0 0 0 5px var(--rule), 0 14px 30px rgba(74,60,40,.10);
+  padding:26px 26px 22px; display:flex; gap:22px; align-items:flex-start;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.folio:hover{ transform:translateY(-3px); box-shadow:0 0 0 4px var(--paper), 0 0 0 5px var(--rule), 0 20px 40px rgba(74,60,40,.16); }
+.folio .watermark{
+  position:absolute; right:10px; bottom:-18px; font-family:var(--bengali); font-size:86px;
+  line-height:1; color:var(--c); opacity:.10; pointer-events:none; user-select:none;
+}
+.folio .cover{ flex:none; width:92px; }
+.folio .cover img{ width:92px; height:auto; box-shadow:0 2px 4px rgba(60,45,25,.18); }
+.folio .ghost{ width:92px; aspect-ratio:210/297; background:var(--tint);
+  border:1px solid var(--rule); display:flex; flex-direction:column; align-items:center;
+  justify-content:center; gap:3px; font-family:var(--bengali); color:var(--mute); font-size:11px; }
+.folio .body{ position:relative; z-index:1; }
+.folio .kicker{ font-size:10.5px; letter-spacing:1.8px; text-transform:uppercase; color:var(--mute); }
+.folio h3{ font-family:var(--bengali); font-weight:600; font-size:21px; margin:5px 0 2px; }
+.folio .en{ font-style:italic; font-size:13.5px; color:var(--mute); margin:0 0 8px; }
+.folio p{ margin:0; font-size:14.5px; line-height:1.55; color:#3b3328; }
+.folio .meta{ margin-top:10px; font-size:11.5px; letter-spacing:.3px; color:var(--mute);
+  display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+.folio .meta b{ font-family:var(--bengali); font-weight:600; color:var(--ink); }
+.folio .go{ font-size:12px; letter-spacing:.6px; border-bottom:1.5px solid var(--c); padding-bottom:1px; }
+.folio.soon{ opacity:.72; }
+.folio.soon .cover .ghost{ opacity:.8; }
+
+/* ---------- how ---------- */
+.how{ background:var(--tint); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+.how .grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:26px 44px; margin-top:24px; }
+.how h3{ font-family:var(--bengali); font-weight:600; font-size:16px; margin:0 0 4px; }
+.how p{ margin:0; font-size:14.5px; color:#3b3328; }
+
+/* ---------- footer ---------- */
+footer{ padding:40px 0 60px; }
+footer .row{ display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between;
+  font-size:12.5px; color:var(--mute); }
+footer a{ border-bottom:1px solid var(--rule); }
+
+@media (max-width:760px){
+  .shelf{ grid-template-columns:1fr; }
+  .how .grid{ grid-template-columns:1fr; }
+  nav.top{ display:none; }
+  .hero .glyph{ font-size:190px; right:-40px; opacity:.07; }
+  .folio{ padding:20px; gap:16px; }
+  .folio .cover, .folio .cover img, .folio .ghost{ width:74px; }
+}
+
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="row">
+      <a class="brand" href="#top"><b>বাংলা</b><i>/ Library</i></a>
+      <nav class="top">
+        <a href="#course">The course</a>
+        <a href="#guides">Guides</a>
+        <a href="#how">How it works</a>
+        <a href="https://github.com/Abhinav-Prabhakar/BengaliLibrary">GitHub</a>
+      </nav>
+    </div>
+    <div class="rule"><span>❖</span></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap hero">
+    <div class="glyph"><span class="bn">ব</span></div>
+    <div class="kicker">Kolkata Bengali · the script and the city</div>
+    <h1>One shelf for every <em>শব্দ</em>.</h1>
+    <p class="lede">Six volumes, A1 to C2, and five picture guides for Kolkata. <b>Romanised on every
+      line</b>, so a beginner can read a sentence before knowing the script — and glossed, so no word
+      is ever looked up in another book.</p>
+
+    <div class="stats">
+      <div class="stat"><b id="s-books">১</b><span>books out</span></div>
+      <div class="stat"><b id="s-pages">৯০</b><span>pages</span></div>
+      <div class="stat"><b id="s-words">৯৮৯</b><span>words glossed</span></div>
+      <div class="stat"><b>৬</b><span>levels, A1–C2</span></div>
+    </div>
+  </div>
+
+  <div class="wrap"><div class="rule"><span>৺</span></div></div>
+
+  <section id="course">
+    <div class="wrap">
+      <div class="sec-head"><h2>পাঠক্রম</h2><p>The course · thirty-six chapters a volume, four sitting tests, one final.</p></div>
+      <div class="shelf" id="shelf"></div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head"><h2>শহরের পথে</h2><p>Five picture guides · things pictured, phrases for the counter.</p></div>
+      <div class="shelf" id="guides-shelf"></div>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="wrap">
+      <div class="sec-head"><h2>কীভাবে পড়বেন</h2><p>Four rules the whole series obeys.</p></div>
+      <div class="grid">
+        <div><h3>শব্দ আগে, বাক্য পরে</h3><p>Word first, sentence after. Every chapter opens with its word list; nothing in a sentence has not been taught or glossed.</p></div>
+        <div><h3>প্রতি অধ্যায়ে দুই পাতা</h3><p>Two pages a chapter: the words, two or three explanations, a conversation or a story, one trap, twelve drills.</p></div>
+        <div><h3>উত্তর পত্রে</h3><p>Every drill and every test item is answered at the back, numbered chapter.item. Mark first, then check.</p></div>
+        <div><h3>বিনামূল্যে</h3><p>A4, no bleed, no crop marks. Print it at home, hand it to a class, keep it. Not for sale.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rule" style="margin-bottom:22px"><span>৺</span></div>
+    <div class="row">
+      <div>Kolkata Bengali · chalit, not sadhu · set in Noto Serif Bengali and Charter · 2026</div>
+      <div>Free to read, print and teach from — not for sale. <a href="LICENSE.md">Licence</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* The shelf is data. One array, two grids: the course and the guides. */
+const BOOKS = [
+  {
+    "id": "v1",
+    "short": "Bengali I",
+    "bn": "বাংলা ১",
+    "glyph": "১",
+    "cat": "Course",
+    "level": "A1",
+    "note": "The script, the sentence, a day in the city, the past and the plan. Thirty-six chapters, four sitting tests, an eighty-item final, the key, and a glossary of every word it prints.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · glossary of 989 words",
+    "pages": 90,
+    "words": "989",
+    "ac": "#b08968",
+    "cv": "#efe6d2",
+    "soon": false,
+    "pdf": "books/bengali-volume-1-a1.pdf",
+    "cover": "covers/v1.jpg",
+    "mb": "2.7"
+  },
+  {
+    "id": "v2",
+    "short": "Bengali II",
+    "bn": "বাংলা ২",
+    "glyph": "২",
+    "cat": "Course",
+    "level": "A2",
+    "note": "A week without English: the market, the kitchen, the clinic, the bank, the phone, the address, and the complaint that gets an answer.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 96,
+    "words": "",
+    "ac": "#9a6f4a",
+    "cv": "#ece0cc",
+    "soon": true
+  },
+  {
+    "id": "v3",
+    "short": "Bengali III",
+    "bn": "বাংলা ৩",
+    "glyph": "৩",
+    "cat": "Course",
+    "level": "B1",
+    "note": "The language that argues: clauses, the correlative, reported speech, the editorial, the CV, the meeting, the negotiation.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 105,
+    "words": "",
+    "ac": "#7f5533",
+    "cv": "#eadcc6",
+    "soon": true
+  },
+  {
+    "id": "v4",
+    "short": "Bengali IV",
+    "bn": "বাংলা ৪",
+    "glyph": "৪",
+    "cat": "Course",
+    "level": "B2",
+    "note": "The formal language and the abstract world: the essay and its defence, nominalisation, hedging, the short story, the review, the chronicle.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 102,
+    "words": "",
+    "ac": "#6a3f2a",
+    "cv": "#e7d8c2",
+    "soon": true
+  },
+  {
+    "id": "v5",
+    "short": "Bengali V",
+    "bn": "বাংলা ৫",
+    "glyph": "৫",
+    "cat": "Course",
+    "level": "C1",
+    "note": "The register of the world: Tagore and the moderns, poetry and metre, the essay as literature, the speech, the statute, the abstract.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 117,
+    "words": "",
+    "ac": "#4f2f24",
+    "cv": "#e3d4be",
+    "soon": true
+  },
+  {
+    "id": "v6",
+    "short": "Bengali VI",
+    "bn": "বাংলা ৬",
+    "glyph": "৬",
+    "cat": "Course",
+    "level": "C2",
+    "note": "Nothing left outside the language: sadhu as literature, the dialects as listening, rhetoric, translation of prose and verse, and writing about writing.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 120,
+    "words": "",
+    "ac": "#2a1c16",
+    "cv": "#dfd0ba",
+    "soon": true
+  },
+  {
+    "id": "g1",
+    "short": "First Words",
+    "bn": "প্রথম কথা",
+    "glyph": "০১",
+    "cat": "Picture guide",
+    "level": "A1",
+    "note": "Hello, thank you, yes, no, water, how much: the first hour in Kolkata, in twenty-four pictured words and twelve sentences that do most of the work.",
+    "meta": "15 pages · 24 pictured words · 12 sentences",
+    "pages": 15,
+    "words": "",
+    "ac": "#b08968",
+    "cv": "#efe6d2",
+    "soon": true
+  },
+  {
+    "id": "g2",
+    "short": "The Market",
+    "bn": "বাজার",
+    "glyph": "০২",
+    "cat": "Picture guide",
+    "level": "A2",
+    "note": "Gariahat and New Market: vegetables, fish, weighing, prices, the change — and how to ask for half a kilo without pointing.",
+    "meta": "16 pages · the market, end to end",
+    "pages": 16,
+    "words": "",
+    "ac": "#9a6f4a",
+    "cv": "#ece0cc",
+    "soon": true
+  },
+  {
+    "id": "g3",
+    "short": "The Street",
+    "bn": "রাস্তা",
+    "glyph": "০৩",
+    "cat": "Picture guide",
+    "level": "A2",
+    "note": "Directions, the metro, the tram, the bus, the taxi, and the signs at the corner — the twelve phrases that get you across the city.",
+    "meta": "16 pages · directions and the metro",
+    "pages": 16,
+    "words": "",
+    "ac": "#7f5533",
+    "cv": "#eadcc6",
+    "soon": true
+  },
+  {
+    "id": "g4",
+    "short": "Food",
+    "bn": "খাবার",
+    "glyph": "০৪",
+    "cat": "Picture guide",
+    "level": "B1",
+    "note": "The pice hotel and the roll shop: the menu, jhal kom, mishti, the bill, the tip, and what to say when it is too hot.",
+    "meta": "16 pages · the menu and the bill",
+    "pages": 16,
+    "words": "",
+    "ac": "#6a3f2a",
+    "cv": "#e7d8c2",
+    "soon": true
+  },
+  {
+    "id": "g5",
+    "short": "Help",
+    "bn": "সাহায্য",
+    "glyph": "০৫",
+    "cat": "Picture guide",
+    "level": "B1",
+    "note": "A pharmacy, a clinic, a lost phone, a police station, 112 — and the words you need when you cannot think of words.",
+    "meta": "16 pages · the hour something goes wrong",
+    "pages": 16,
+    "words": "",
+    "ac": "#4f2f24",
+    "cv": "#e3d4be",
+    "soon": true
+  }
+];
+const BN = "০১২৩৪৫৬৭৮৯";
+const bn = n => String(n).replace(/\d/g, d => BN[+d]);
+
+const $ = (s, r = document) => r.querySelector(s);
+
+function folio(b) {
+  const built = !b.soon;
+  const el = document.createElement(built ? "a" : "div");
+  el.className = "folio" + (built ? "" : " soon");
+  el.dataset.level = b.level || "";
+  if (built) el.href = b.pdf;
+  el.style.setProperty("--c", b.ac);
+
+  const cover = built
+    ? `<img src="${b.cover}" alt="${b.short} cover" loading="lazy">`
+    : `<span class="ghost">${bn(b.pages)}<br>পাতা</span>`;
+
+  el.innerHTML = `
+    <span class="cover">${cover}</span>
+    <span class="body">
+      <span class="kicker">${b.cat} · ${b.level}</span>
+      <h3>${b.bn}</h3>
+      <p class="en">${b.short}</p>
+      <p>${b.note}</p>
+      <span class="meta"><b>${bn(b.pages)}</b> pages
+        ${built ? `<span class="go">পড়ুন →</span>` : `<span>প্রস্তুত হচ্ছে</span>`}</span>
+    </span>
+    <span class="watermark">${b.glyph}</span>`;
+  return el;
+}
+
+function fill(target, list) {
+  const box = $(target);
+  list.forEach(b => box.appendChild(folio(b)));
+}
+
+const course = BOOKS.filter(b => b.cat === "Course");
+const guides = BOOKS.filter(b => b.cat === "Picture guide");
+fill("#shelf", course);
+fill("#guides-shelf", guides);
+
+const out = BOOKS.filter(b => !b.soon);
+$("#s-books").textContent = bn(out.length);
+$("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
+$("#s-words").textContent = bn(989);
+
+</script>
+</body>
+</html>
