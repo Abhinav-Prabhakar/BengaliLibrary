@@ -8,8 +8,8 @@
 
 [![Volumes](https://img.shields.io/badge/volumes-6-b08968?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-7f5533?style=flat-square)](#the-course)
-[![Pages](https://img.shields.io/badge/pages%20out-618-4f2f24?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-3,760-2a1c16?style=flat-square)](#all-the-pdfs)
+[![Pages](https://img.shields.io/badge/pages%20out-751-4f2f24?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-3,832-2a1c16?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-a63d24?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/BengaliLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
@@ -31,7 +31,7 @@
 <td align="center" width="16%"><a href="docs/books/bengali-volume-3-b1.pdf"><img src="docs/covers/v3.jpg" width="150" alt="Bengali III"><br><sub><b>Bengali III</b><br>114 pages · 3.7 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/bengali-volume-4-b2.pdf"><img src="docs/covers/v4.jpg" width="150" alt="Bengali IV"><br><sub><b>Bengali IV</b><br>114 pages · 3.8 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/bengali-volume-5-c1.pdf"><img src="docs/covers/v5.jpg" width="150" alt="Bengali V"><br><sub><b>Bengali V</b><br>114 pages · 3.8 MB</sub></a></td>
-<td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">C2</b>120 pp<br>in preparation</div></td>
+<td align="center" width="16%"><a href="docs/books/bengali-volume-6-c2.pdf"><img src="docs/covers/v6.jpg" width="150" alt="Bengali VI"><br><sub><b>Bengali VI</b><br>126 pages · 4.4 MB</sub></a></td>
 </tr>
 </table>
 
@@ -80,12 +80,14 @@ sadhu arrives in Volume Six, to be recognised and never imitated.
 | **Bengali III** | Course | B1 | 114 | [PDF](docs/books/bengali-volume-3-b1.pdf) |
 | **Bengali IV** | Course | B2 | 114 | [PDF](docs/books/bengali-volume-4-b2.pdf) |
 | **Bengali V** | Course | C1 | 114 | [PDF](docs/books/bengali-volume-5-c1.pdf) |
-| **Bengali VI** | Course | C2 | 120 | _in preparation_ |
+| **Bengali VI** | Course | C2 | 126 | [PDF](docs/books/bengali-volume-6-c2.pdf) |
 | **First Words** | Picture guide | A1 | 15 | [PDF](docs/books/guide-01-pratham-katha.pdf) |
 | **The Market** | Picture guide | A2 | 16 | [PDF](docs/books/guide-02-bazar.pdf) |
 | **The Street** | Picture guide | A2 | 16 | [PDF](docs/books/guide-03-rasta.pdf) |
 | **Food** | Picture guide | B1 | 16 | [PDF](docs/books/guide-04-khabar.pdf) |
 | **Help** | Picture guide | B1 | 16 | [PDF](docs/books/guide-05-sahajya.pdf) |
+| **The Index** | Reference |  | 5 | [PDF](docs/books/bengali-index.pdf) |
+| **The Drill Sheet** | Reference |  | 2 | [PDF](docs/books/bengali-drill-sheet.pdf) |
 
 Every PDF is A4, no bleed, no crop marks — print it on any home printer.
 

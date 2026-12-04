@@ -112,6 +112,22 @@ guides.forEach((b, i) => {
   $("#guides-shelf").appendChild(el);
 });
 
+/* ---------------- the two sheets ---------------- */
+const refs = BOOKS.filter(b => b.cat === "Reference");
+refs.forEach((b, i) => {
+  const el = document.createElement("a");
+  el.className = "folio ref";
+  el.style.setProperty("--c", b.ac);
+  el.href = b.pdf;
+  el.innerHTML = `
+    <div class="n">${bn(i + 1)}</div>
+    <h3>${b.bn}</h3>
+    <div class="en">${b.short} · ${bn(b.pages)} pages</div>
+    <div class="say">${b.note}</div>
+    <div class="pg">${bn(b.pages)} পাতা · PDF</div>`;
+  $("#ref-shelf").appendChild(el);
+});
+
 /* ---------------- stats ---------------- */
 const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);

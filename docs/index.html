@@ -195,6 +195,9 @@ section{ padding:64px 0 8px; }
 .folio .en{ font-style:italic; font-size:12.5px; color:var(--mute); }
 .folio .say{ margin-top:auto; padding-top:16px; font-family:var(--bengali); font-size:15px; color:var(--ink2); }
 .folio .pg{ margin-top:8px; font-size:10.5px; letter-spacing:1px; text-transform:uppercase; color:var(--mute); }
+.folios.ref{ grid-template-columns:repeat(2,1fr); }
+.folio.ref .say{ font-family:var(--serif); font-size:13px; line-height:1.5; color:var(--ink2); }
+.folio.ref .h3, .folio.ref h3{ font-size:20px; }
 
 /* ---------- how ---------- */
 .how{ background:var(--tint); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
@@ -259,6 +262,7 @@ footer{ padding:36px 0 46px; }
       <a href="#course">The course</a>
       <a href="#letters">The letters</a>
       <a href="#guides">Guides</a>
+      <a href="#reference">Sheets</a>
       <a href="https://github.com/Abhinav-Prabhakar/BengaliLibrary">GitHub</a>
     </nav>
     <span class="chip bn" id="chip">৬ খণ্ড</span>
@@ -333,6 +337,16 @@ footer{ padding:36px 0 46px; }
         <p>Five picture guides · things pictured, phrases for the counter.</p>
       </div>
       <div class="folios" id="guides-shelf"></div>
+    </div>
+  </section>
+
+  <section id="reference">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="bn">দুই পাতা</h2>
+        <p>Two sheets to print: the map of the course, and the drill sheet that stays beside the book.</p>
+      </div>
+      <div class="folios ref" id="ref-shelf"></div>
     </div>
   </section>
 
@@ -474,12 +488,16 @@ const BOOKS  = [
     "cat": "Course",
     "level": "C2",
     "note": "Nothing left outside the language: sadhu as literature, the dialects as listening, rhetoric, translation of prose and verse, and writing about writing.",
-    "meta": "36 chapters · 4 sitting tests · 80-item final",
-    "pages": 120,
-    "words": "",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · 632 answers · 3,832 words",
+    "pages": 126,
+    "words": "3,832",
     "ac": "#2a1c16",
     "cv": "#dfd0ba",
-    "soon": true
+    "soon": false,
+    "pdf": "books/bengali-volume-6-c2.pdf",
+    "cover": "covers/v6.jpg",
+    "strip": "shots/v6.png",
+    "mb": "4.4"
   },
   {
     "id": "g1",
@@ -575,6 +593,44 @@ const BOOKS  = [
     "cover": "covers/g5.jpg",
     "strip": "shots/g5.png",
     "mb": "1.4"
+  },
+  {
+    "id": "index",
+    "short": "The Index",
+    "bn": "সূচি",
+    "glyph": "সূ",
+    "cat": "Reference",
+    "level": "",
+    "note": "The map of the whole course: what each level teaches, what a volume contains, what it costs in hours, and how to study a single chapter.",
+    "meta": "5 pages · the course map",
+    "pages": 5,
+    "words": "",
+    "ac": "#4f2f24",
+    "cv": "#efe6d2",
+    "soon": false,
+    "pdf": "books/bengali-index.pdf",
+    "cover": "covers/index.jpg",
+    "strip": "shots/index.png",
+    "mb": "0.3"
+  },
+  {
+    "id": "drill",
+    "short": "The Drill Sheet",
+    "bn": "অনুশীলন",
+    "glyph": "অ",
+    "cat": "Reference",
+    "level": "",
+    "note": "Sixty phrases in six situations, a self-marked test of forty, and the seven traps that give you away — two pages to print and keep beside the book.",
+    "meta": "2 pages · 60 phrases · 6 situations",
+    "pages": 2,
+    "words": "",
+    "ac": "#4f2f24",
+    "cv": "#efe6d2",
+    "soon": false,
+    "pdf": "books/bengali-drill-sheet.pdf",
+    "cover": "covers/drill.jpg",
+    "strip": "shots/drill.png",
+    "mb": "0.3"
   }
 ];
 const ART    = {"hero": "art/hero.jpg"};
@@ -688,12 +744,28 @@ guides.forEach((b, i) => {
   $("#guides-shelf").appendChild(el);
 });
 
+/* ---------------- the two sheets ---------------- */
+const refs = BOOKS.filter(b => b.cat === "Reference");
+refs.forEach((b, i) => {
+  const el = document.createElement("a");
+  el.className = "folio ref";
+  el.style.setProperty("--c", b.ac);
+  el.href = b.pdf;
+  el.innerHTML = `
+    <div class="n">${bn(i + 1)}</div>
+    <h3>${b.bn}</h3>
+    <div class="en">${b.short} · ${bn(b.pages)} pages</div>
+    <div class="say">${b.note}</div>
+    <div class="pg">${bn(b.pages)} পাতা · PDF</div>`;
+  $("#ref-shelf").appendChild(el);
+});
+
 /* ---------------- stats ---------------- */
 const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
 $("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
-$("#s-words").textContent = bn(3760);
+$("#s-words").textContent = bn(3832);
 $("#chip").textContent = `${bn(6)} খণ্ড`;
 
 </script>
