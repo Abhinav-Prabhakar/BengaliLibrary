@@ -488,9 +488,9 @@ const BOOKS  = [
     "cat": "Course",
     "level": "C2",
     "note": "Nothing left outside the language: sadhu as literature, the dialects as listening, rhetoric, translation of prose and verse, and writing about writing.",
-    "meta": "36 chapters · 4 sitting tests · 80-item final · 632 answers · 3,832 words",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · 632 answers · 3,829 words",
     "pages": 126,
-    "words": "3,832",
+    "words": "3,829",
     "ac": "#2a1c16",
     "cv": "#dfd0ba",
     "soon": false,
@@ -765,7 +765,7 @@ const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
 $("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
-$("#s-words").textContent = bn(3832);
+$("#s-words").textContent = bn(3829);
 $("#chip").textContent = `${bn(6)} খণ্ড`;
 
 </script>
