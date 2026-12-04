@@ -681,7 +681,7 @@ const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
 $("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
-$("#s-words").textContent = bn(3344);
+$("#s-words").textContent = bn(3359);
 $("#chip").textContent = `${bn(6)} খণ্ড`;
 
 </script>

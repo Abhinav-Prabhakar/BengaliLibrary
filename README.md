@@ -9,7 +9,7 @@
 [![Volumes](https://img.shields.io/badge/volumes-6-b08968?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-7f5533?style=flat-square)](#the-course)
 [![Pages](https://img.shields.io/badge/pages%20out-472-4f2f24?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-3,344-2a1c16?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-3,359-2a1c16?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-a63d24?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/BengaliLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
