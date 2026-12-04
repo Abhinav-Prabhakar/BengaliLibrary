@@ -8,8 +8,8 @@
 
 [![Volumes](https://img.shields.io/badge/volumes-6-b08968?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-7f5533?style=flat-square)](#the-course)
-[![Pages](https://img.shields.io/badge/pages%20out-586-4f2f24?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-3,507-2a1c16?style=flat-square)](#all-the-pdfs)
+[![Pages](https://img.shields.io/badge/pages%20out-618-4f2f24?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-3,760-2a1c16?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-a63d24?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/BengaliLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
@@ -51,8 +51,8 @@ and a glossary of every word it prints.</sub>
 <td align="center" width="16%"><a href="docs/books/guide-01-pratham-katha.pdf"><img src="docs/covers/g1.jpg" width="132" alt="First Words"><br><sub><b>First Words</b><br>15 pages · 1.7 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/guide-02-bazar.pdf"><img src="docs/covers/g2.jpg" width="132" alt="The Market"><br><sub><b>The Market</b><br>16 pages · 1.5 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/guide-03-rasta.pdf"><img src="docs/covers/g3.jpg" width="132" alt="The Street"><br><sub><b>The Street</b><br>16 pages · 1.3 MB</sub></a></td>
-<td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">B1</b>16 pp<br>in preparation</div></td>
-<td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">B1</b>16 pp<br>in preparation</div></td>
+<td align="center" width="16%"><a href="docs/books/guide-04-khabar.pdf"><img src="docs/covers/g4.jpg" width="132" alt="Food"><br><sub><b>Food</b><br>16 pages · 1.4 MB</sub></a></td>
+<td align="center" width="16%"><a href="docs/books/guide-05-sahajya.pdf"><img src="docs/covers/g5.jpg" width="132" alt="Help"><br><sub><b>Help</b><br>16 pages · 1.4 MB</sub></a></td>
 </tr>
 </table>
 
@@ -84,8 +84,8 @@ sadhu arrives in Volume Six, to be recognised and never imitated.
 | **First Words** | Picture guide | A1 | 15 | [PDF](docs/books/guide-01-pratham-katha.pdf) |
 | **The Market** | Picture guide | A2 | 16 | [PDF](docs/books/guide-02-bazar.pdf) |
 | **The Street** | Picture guide | A2 | 16 | [PDF](docs/books/guide-03-rasta.pdf) |
-| **Food** | Picture guide | B1 | 16 | _in preparation_ |
-| **Help** | Picture guide | B1 | 16 | _in preparation_ |
+| **Food** | Picture guide | B1 | 16 | [PDF](docs/books/guide-04-khabar.pdf) |
+| **Help** | Picture guide | B1 | 16 | [PDF](docs/books/guide-05-sahajya.pdf) |
 
 Every PDF is A4, no bleed, no crop marks — print it on any home printer.
 

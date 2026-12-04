@@ -551,7 +551,11 @@ const BOOKS  = [
     "words": "",
     "ac": "#6a3f2a",
     "cv": "#e7d8c2",
-    "soon": true
+    "soon": false,
+    "pdf": "books/guide-04-khabar.pdf",
+    "cover": "covers/g4.jpg",
+    "strip": "shots/g4.png",
+    "mb": "1.4"
   },
   {
     "id": "g5",
@@ -566,7 +570,11 @@ const BOOKS  = [
     "words": "",
     "ac": "#4f2f24",
     "cv": "#e3d4be",
-    "soon": true
+    "soon": false,
+    "pdf": "books/guide-05-sahajya.pdf",
+    "cover": "covers/g5.jpg",
+    "strip": "shots/g5.png",
+    "mb": "1.4"
   }
 ];
 const ART    = {"hero": "art/hero.jpg"};
@@ -685,7 +693,7 @@ const out = BOOKS.filter(b => !b.soon);
 $("#s-books").textContent = bn(out.length);
 $("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
 $("#s-pages").textContent = bn(out.reduce((n, b) => n + b.pages, 0));
-$("#s-words").textContent = bn(3507);
+$("#s-words").textContent = bn(3760);
 $("#chip").textContent = `${bn(6)} খণ্ড`;
 
 </script>
