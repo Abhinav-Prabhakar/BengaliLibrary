@@ -8,8 +8,8 @@
 
 [![Volumes](https://img.shields.io/badge/volumes-6-b08968?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-7f5533?style=flat-square)](#the-course)
-[![Pages](https://img.shields.io/badge/pages%20out-472-4f2f24?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-3,359-2a1c16?style=flat-square)](#all-the-pdfs)
+[![Pages](https://img.shields.io/badge/pages%20out-586-4f2f24?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-3,507-2a1c16?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-a63d24?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/BengaliLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
@@ -30,7 +30,7 @@
 <td align="center" width="16%"><a href="docs/books/bengali-volume-2-a2.pdf"><img src="docs/covers/v2.jpg" width="150" alt="Bengali II"><br><sub><b>Bengali II</b><br>107 pages · 3.3 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/bengali-volume-3-b1.pdf"><img src="docs/covers/v3.jpg" width="150" alt="Bengali III"><br><sub><b>Bengali III</b><br>114 pages · 3.7 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/bengali-volume-4-b2.pdf"><img src="docs/covers/v4.jpg" width="150" alt="Bengali IV"><br><sub><b>Bengali IV</b><br>114 pages · 3.8 MB</sub></a></td>
-<td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">C1</b>117 pp<br>in preparation</div></td>
+<td align="center" width="16%"><a href="docs/books/bengali-volume-5-c1.pdf"><img src="docs/covers/v5.jpg" width="150" alt="Bengali V"><br><sub><b>Bengali V</b><br>114 pages · 3.8 MB</sub></a></td>
 <td align="center" width="16%"><div style="border:1px solid #d8cbb2;padding:26px 8px;color:#8a7f6d;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#1d1913">C2</b>120 pp<br>in preparation</div></td>
 </tr>
 </table>
@@ -79,7 +79,7 @@ sadhu arrives in Volume Six, to be recognised and never imitated.
 | **Bengali II** | Course | A2 | 107 | [PDF](docs/books/bengali-volume-2-a2.pdf) |
 | **Bengali III** | Course | B1 | 114 | [PDF](docs/books/bengali-volume-3-b1.pdf) |
 | **Bengali IV** | Course | B2 | 114 | [PDF](docs/books/bengali-volume-4-b2.pdf) |
-| **Bengali V** | Course | C1 | 117 | _in preparation_ |
+| **Bengali V** | Course | C1 | 114 | [PDF](docs/books/bengali-volume-5-c1.pdf) |
 | **Bengali VI** | Course | C2 | 120 | _in preparation_ |
 | **First Words** | Picture guide | A1 | 15 | [PDF](docs/books/guide-01-pratham-katha.pdf) |
 | **The Market** | Picture guide | A2 | 16 | [PDF](docs/books/guide-02-bazar.pdf) |
